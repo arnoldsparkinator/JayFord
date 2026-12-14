@@ -1101,7 +1101,18 @@
    "2027-12-12"
   ]
  },
- "changes": [],
+ "changes": [
+  {
+   "i": 211,
+   "was_a": "2027-09-17",
+   "was_b": "2027-09-19",
+   "now_a": "2027-09-24",
+   "now_b": "2027-09-26",
+   "noticed": "2026-12-14",
+   "seq": 1,
+   "source": "https://www.v8sleuth.com.au/motorcraft-renews-mustang-cup-australia-backing/"
+  }
+ ],
  "sources": {
   "F1": [
    "https://www.formula1.com/en/racing/2027"
@@ -1149,7 +1160,10 @@
   ],
   "MCAU": [
    "https://racingcalendar.net/",
-   "https://motorsport.org.au/"
+   "https://motorsport.org.au/",
+   "https://www.v8sleuth.com.au/motorcraft-renews-mustang-cup-australia-backing/",
+   "https://racingcalendar.net/circuit/queensland-raceway",
+   "https://speedcafe.com/supercars-news-2027-calendar-forces-shannons-speedseries-nextgen-nz-championship-date-changes-details/"
   ],
   "SC": [
    "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events"
