@@ -22,7 +22,7 @@ h1{font-size:30px;line-height:1.15;font-weight:500;margin:16px 0 4px}h2{font-siz
 #ics-changed{margin-left:8px}
 .sub{margin-top:14px}.sub .small-t a{color:inherit}</style></head><body><div class="wrap">
 <h1>Ford motorsport to end 2027</h1><div class="fact" id="fact"></div>
-<p>Every Ford event I could find on the official series calendars, from this weekend's Abu Dhabi Grand Prix to the 2027 season end on 12 Dec 2027. Tick the series you want, then add them to your diary. Dates are rechecked weekly; anything that moves is flagged Changed.</p>
+<p>Every Ford event I could find on the official series calendars, from the 2026 season finale through to the 2027 season end on 12 Dec 2027. Tick the series you want, then add them to your diary. Dates are rechecked weekly; anything that moves is flagged Changed.</p>
 <div class="chbanner" id="chbanner" hidden><b id="chcount"></b><br>The list shows the new dates, with the old dates under each moved event. Tap the Changed chip to see only those, then add the new versions to your diary.</div>
 <h2>Choose series</h2><div class="chips" id="chips"></div>
 <h2>Add to your diary</h2>
@@ -30,7 +30,7 @@ h1{font-size:30px;line-height:1.15;font-weight:500;margin:16px 0 4px}h2{font-siz
 <a class="btn" id="ics" href="#">Add all selected to diary (.ics)</a><a class="btn" id="ics-changed" href="#" hidden>Add just the moved ones (.ics)</a><div class="small-t" id="cnt"></div><div class="sub"><a class="btn" id="subbtn" href="webcal://arnoldsparkinator.github.io/JayFord/ford.ics">Subscribe on iPhone (auto-updating)</a><div class="small-t">Adds a Ford calendar that updates itself when dates move. Remove it any time with Unsubscribe. Phones refresh on their own schedule, not instantly. <a href="ford.ics">Plain .ics link</a></div></div>
 <h2 id="calhead">Calendar</h2><div id="list"></div>
 <div class="note"><b>What is not in here.</b> Dates are race weekends or event windows from the series calendars, and some are provisional. Session times are not included, so entries are all-day. Ford says it races in about 35 series; this page covers the 22 with published 2027 dates. Not here yet: other national GT4 and Rally2 championships (including the British Rally Championship), Ultra4 regional races, NORRA and club series. Where Ford's 2027 entry is not confirmed, the series note says so.</div>
-<p class="small-t">Dates checked 4 Dec 2026 against each series' own calendar or organiser, rechecked weekly; when a date moves, the event is flagged Changed with its old dates and when the move was noticed. Illustration is an original stylised artwork, not a photo.</p>
+<p class="small-t">Calendars checked 28 Dec 2026 against each series' own calendar or organiser, rechecked every Monday; when a date moves, the event is flagged Changed with its old dates and when the move was noticed. Page updated 28 Dec 2026, 09:17 GMT. Illustration is an original stylised artwork, not a photo.</p>
 <div id="notes" class="small-t"></div>
 </div><script>
 const S=[{"code": "F1", "name": "Formula 1", "ford": "Red Bull Ford Powertrains, Ford\u2019s F1 return since 2026", "source": "formula1.com"}, {"code": "WRC", "name": "World Rally Championship", "ford": "M-Sport Ford Fiesta Rally2 cars in 2027 (about three). Ford factory Rally1 programme from 2028", "source": "wrc.com"}, {"code": "ERC", "name": "European Rally Championship", "ford": "Customer Ford Rally2 cars. Ford presence varies by round", "source": "fiaerc.com"}, {"code": "RAID", "name": "Dakar and World Rally-Raid", "ford": "Ford Racing Raptor T1+ factory team. Morocco finale date not yet found", "source": "worldrallyraidchampionship.com, dakar.com"}, {"code": "WEC", "name": "World Endurance Championship", "ford": "Ford joins the Hypercar class in 2027", "source": "fiawec.com"}, {"code": "IMSA", "name": "IMSA SportsCar Championship", "ford": "Mustang GT3 in the GT classes", "source": "imsa.com"}, {"code": "GTWC", "name": "GT World Challenge Europe", "ford": "Mustang GT3 (HRT ran it in 2026). 2027 entries not confirmed. Hungaroring round date not found", "source": "gt-world-challenge-europe.com"}, {"code": "ADAC", "name": "ADAC GT Masters", "ford": "Haupt Racing Team Mustang GT3 confirmed for 2027", "source": "adac-motorsport.de"}, {"code": "DTM", "name": "DTM", "ford": "Ford lists DTM among its Mustang series. 2027 entries not confirmed", "source": "dtm.com"}, {"code": "N24", "name": "Nurburgring 24 Hours", "ford": "Factory-supported HRT Mustang GT3 in 2026. 2027 line-up not announced", "source": "24h-rennen.de"}, {"code": "GT4A", "name": "Pirelli GT4 America", "ford": "Mustang GT4 (BSI Racing confirmed for 2027)", "source": "gt4-america.com"}, {"code": "GT4WS", "name": "GT4 Winter Series", "ford": "Mustang GT4 (Academy Motorsport confirmed for 2027)", "source": "winter-series.racing"}, {"code": "MC", "name": "Mustang Challenge North America", "ford": "Mustang Dark Horse R one-make. Provisional dates", "source": "fordracing.com, imsa.com"}, {"code": "MCUS", "name": "Mustang Cup USA", "ford": "Mustang Dark Horse R one-make", "source": "fordracing.com"}, {"code": "MCAU", "name": "Mustang Cup Australia", "ford": "Mustang Dark Horse R one-make. Provisional, a sixth round still to come", "source": "racingcalendar.net, motorsport.org.au"}, {"code": "SC", "name": "Supercars", "ford": "Mustang GT V8 Supercar", "source": "supercars.com"}, {"code": "NC", "name": "NASCAR Cup", "ford": "Mustang Dark Horse", "source": "nascar.com"}, {"code": "NO", "name": "NASCAR O'Reilly", "ford": "Mustang", "source": "nascar.com"}, {"code": "NT", "name": "NASCAR Trucks", "ford": "F-150", "source": "nascar.com"}, {"code": "NHRA", "name": "NHRA drag racing", "ford": "Mustang Funny Cars (Tasca, Wilkerson). Not every car at every race", "source": "nhra.com"}, {"code": "FD", "name": "Formula Drift", "ford": "RTR Mustang drift cars. Five Ford titles", "source": "formulad.com"}, {"code": "OFF", "name": "Baja, King of the Hammers, Pikes Peak", "ford": "Bronco DR, F-150 Raptor and Bronco Raptor entries", "source": "score-raceinfo.com, kingofthehammers.com, ppihc.org"}];
@@ -56,7 +56,7 @@ function ics(evts){const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//JayFord//
 function render(){
  document.getElementById('fact').textContent=E.length+' events, '+S.length+' series';
  const bn=document.getElementById('chbanner');
- if(C.length){bn.hidden=false;document.getElementById('chcount').textContent=C.length+(C.length===1?' event':' events')+' moved since 4 Dec'}else bn.hidden=true;
+ if(C.length){bn.hidden=false;document.getElementById('chcount').textContent=C.length+(C.length===1?' event':' events')+' moved since first published on 4 Dec 2026'}else bn.hidden=true;
  document.getElementById('ics-changed').hidden=!C.length;
  document.getElementById('calhead').textContent=onlyChanged?'Changed events':'Calendar';
  document.getElementById('chips').innerHTML=S.map(s=>'<button class="chip" data-c="'+s.code+'" aria-pressed="'+sel.includes(s.code)+'">'+esc(s.name)+'<span>'+E.filter(e=>e.s===s.code).length+'</span></button>').join('')
@@ -76,5 +76,24 @@ document.getElementById('chips').onclick=ev=>{const b=ev.target.closest('button'
  localStorage.setItem(K,JSON.stringify(sel));render()};
 document.getElementById('ics').onclick=function(ev){ev.preventDefault();const ch=E.filter(e=>sel.includes(e.s));if(!ch.length)return;ics(ch)};
 document.getElementById('ics-changed').onclick=function(ev){ev.preventDefault();const ch=E.filter(e=>sel.includes(e.s)&&chBy[e.i]);if(!ch.length)return;ics(ch)};
+const APP_BUILD = "28 Dec 2026, 09:17 GMT";
+let updChecking=false;
+async function checkForUpdate(){
+ if(updChecking)return;updChecking=true;
+ try{
+  const r=await fetch(location.pathname+"?v="+Date.now(),{cache:"no-store"});
+  if(!r.ok)return;
+  const m=(await r.text()).match(/const APP_BUILD = "([^"]+)"/);
+  if(m&&m[1]!==APP_BUILD&&Date.now()-Number(sessionStorage.getItem('fordReloadAt')||0)>60000){
+   sessionStorage.setItem('fordReloadAt',String(Date.now()));
+   if("caches" in window){try{(await caches.keys()).forEach(k=>caches.delete(k))}catch(e){}}
+   location.reload();
+  }
+ }catch(e){}
+ finally{updChecking=false}
+}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')checkForUpdate()});
+window.addEventListener('pageshow',e=>{if(e.persisted)checkForUpdate()});
+checkForUpdate();
 render();
 </script></body></html>
