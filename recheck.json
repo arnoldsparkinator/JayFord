@@ -1151,7 +1151,8 @@
       "https://www.adac-motorsport.de/en/adac-gt-masters/"
     ],
     "DTM": [
-      "https://www.dtm.com/en/calendar"
+      "https://www.dtm.com/en/calendar",
+      "https://www.dtm.com/en/news/2027-DTM-Alpine-opener-city-spectacle-and-North-Sea-action"
     ],
     "N24": [
       "https://www.24h-rennen.de/en/"
@@ -1200,5 +1201,6 @@
       "https://ppihc.org/"
     ]
   },
-  "note": "baseline = dates as first published 4 Dec 2026, keyed by event id i. changes = [{i, was_a, was_b, noticed, seq}] when a source date moves; seq increments per move and becomes the .ics SEQUENCE. sources = per-series calendar URLs for the weekly recheck."
+  "note": "baseline = dates as first published 4 Dec 2026, keyed by event id i. changes = [{i, was_a, was_b, noticed, seq}] when a source date moves; seq increments per move and becomes the .ics SEQUENCE. sources = per-series calendar URLs for the weekly recheck. Checked 28 Dec 2026: all 22 series verified against their own calendars; no date moves. Known gaps: W2RC Morocco finale 24-29 Oct 2027 and Mustang Cup Australia Symmons Plains 12-14 Mar 2027 are missing from the app; GTWC Hungaroring date still unpublished.",
+  "checked": "2026-12-28"
 }
