@@ -83,7 +83,7 @@ async function checkForUpdate(){
  try{
   const r=await fetch(location.pathname+"?v="+Date.now(),{cache:"no-store"});
   if(!r.ok)return;
-  const m=(await r.text()).match(/const APP_BUILD = "28 Dec 2026, 09:21 GMT"]+)"/);
+  const m=(await r.text()).match(/const APP_BUILD = "([^"]+)"/);
   if(m&&m[1]!==APP_BUILD&&Date.now()-Number(sessionStorage.getItem('fordReloadAt')||0)>60000){
    sessionStorage.setItem('fordReloadAt',String(Date.now()));
    if("caches" in window){try{(await caches.keys()).forEach(k=>caches.delete(k))}catch(e){}}
